@@ -99,14 +99,14 @@ let package = Package(
         // docs/RELEASING.md, "How the map's version relates to the SDK's".
         .package(
             url: "https://github.com/proximiio/proximiio-sdk-ios-binary",
-            exact: "6.0.0-beta.75"
+            exact: "6.0.0-beta.76"
         ),
     ],
     targets: [
         .binaryTarget(
             name: "ProximiioMapBinary",
-            url: "https://github.com/proximiio/proximiio-map-ios-binary/releases/download/6.0.0-beta.68/ProximiioMapBinary.xcframework.zip",
-            checksum: "331d81ef544e45f497fa36f56438912d8abbf8c083e2b5b1ac62b6647334628d"
+            url: "https://github.com/proximiio/proximiio-map-ios-binary/releases/download/6.0.0-beta.69/ProximiioMapBinary.xcframework.zip",
+            checksum: "4c422609a968c5f0c5b52c8f339d53d1624cb60a9f73f45c7d77aa52aa9157cb"
         ),
         // ── the source shim ──────────────────────────────────────────────
         // One line of `@_exported import ProximiioMapBinary`, so customers
